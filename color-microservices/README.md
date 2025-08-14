@@ -36,3 +36,4 @@ java -jar blue-service/target/blue-service-0.0.1-SNAPSHOT.jar
 ## Notes
 - Each service is a fully independent Maven project with its own `pom.xml` and port.
 - No database or external services required.
+- making changes to commmit on feature brach.
